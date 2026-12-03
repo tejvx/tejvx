@@ -13,7 +13,6 @@ I build desktop ML tooling, systems software in Rust & TypeScript, and fast deve
 | Repository | Description | Stack |
 | --- | --- | --- |
 | [tejvx/Damnisium](https://github.com/tejvx/Damnisium) | Dataset annotation studio, headless Colab GPU training & local ONNX/GGUF evaluation | Rust, TypeScript, Tauri |
-| [tejvx/Lavalink](https://github.com/tejvx/Lavalink) | Lavalink server hosting setup for Discord audio bots | Shell, Java |
 | [tejvx/vibes](https://github.com/tejvx/vibes) | Public workspace experiments | Web |
 
 ---
