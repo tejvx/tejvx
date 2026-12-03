@@ -2,7 +2,7 @@
 
 I build desktop ML tooling, systems software in Rust & TypeScript, and fast developer utilities.
 
-- **I code for fun.**
+- **Hobby**: I code for fun.
 - **Stack:** Rust · TypeScript · Python · Javascript · C
 - **Discord:** `tejv`
 
