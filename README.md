@@ -2,8 +2,8 @@
 
 I build desktop ML tooling, systems software in Rust & TypeScript, and fast developer utilities.
 
-- **Main project:** [Damnisium](https://github.com/tejvx/Damnisium) — local-first dataset workstation, headless Google Colab GPU trainer, and ONNX / GGUF evaluator in a portable ~10 MB Windows binary
-- **Stack:** Rust · TypeScript · Tauri v2 · Python · ONNX Runtime · PyTorch · Google Colab APIs
+- **I code for fun.**
+- **Stack:** Rust · TypeScript · Python · Javascript · C
 - **Discord:** `tejv`
 
 ---
